@@ -6,7 +6,7 @@
 
 **An autonomous resource compiler.** A persistent agent on a [Fly.io Sprite](https://fly.io/sprites) turns donations, inventory, kitchen capacity, dietary rules and delivery routes into an executable plan, and recompiles that plan when reality changes. A human approves every consequential change.
 
-[**Live demo**](https://cornucopia-delta.vercel.app) · [Demo script](DEMO_SCRIPT.md) · [Architecture](ARCHITECTURE.md) · [Agent workflow](AGENT_WORKFLOW.md) · [Optimizer](OPTIMIZATION_ENGINE.md)
+[**Live demo**](https://cornucopia-delta.vercel.app) · [Demo Video](https://www.youtube.com/watch?v=M6FPRtBCAyE) · [Architecture](ARCHITECTURE.md) · [Agent workflow](AGENT_WORKFLOW.md) · [Optimizer](OPTIMIZATION_ENGINE.md)
 
 Built for **Fly.io Hacksgiving 2026**
 
@@ -49,8 +49,6 @@ When resources are genuinely insufficient, it says so and escalates, for example
 ## Try it
 
 **Live:** https://cornucopia-delta.vercel.app
-
-**Demo:** [Youtube](https://www.youtube.com/watch?v=M6FPRtBCAyE)
 
 > **Judges:** sign-in details are provided with the submission. The `judge` account can run the whole scenario, including approvals. `judge-viewer` is read-only, so you can see an unauthorized approval being refused.
 
