@@ -4,9 +4,9 @@
 
 ### When resources change, the feast goes on.
 
-**An autonomous resource compiler.** A persistent agent on a [Fly.io Sprite](https://fly.io/sprites) turns donations, inventory, kitchen capacity, dietary rules and delivery routes into an executable plan, and recompiles that plan when reality changes. A human approves every consequential change.
+**An autonomous resource compiler.** A persistent agent turns donations, inventory, kitchen capacity, dietary rules and delivery routes into an executable plan, and recompiles that plan when reality changes. A human approves every consequential change.
 
-[**Live demo**](https://cornucopia-delta.vercel.app) · [Demo Video](https://www.youtube.com/watch?v=M6FPRtBCAyE) · [Architecture](ARCHITECTURE.md) · [Agent workflow](AGENT_WORKFLOW.md) · [Optimizer](OPTIMIZATION_ENGINE.md)
+[Demo Video](https://www.youtube.com/watch?v=M6FPRtBCAyE) · [Architecture](ARCHITECTURE.md) · [Agent workflow](AGENT_WORKFLOW.md) · [Optimizer](OPTIMIZATION_ENGINE.md)
 
 Built for **Fly.io Hacksgiving 2026**
 
@@ -45,12 +45,6 @@ flowchart LR
 6. **Commit.** After explicit approval, the database re-checks everything and commits the plan atomically, with a full audit trail. If reality changed in the meantime, the approval is refused as stale.
 
 When resources are genuinely insufficient, it says so and escalates, for example: *"missing Potatoes 120.0 lb after every valid substitution"*. It never invents a plan.
-
-## Try it
-
-**Live:** https://cornucopia-delta.vercel.app
-
-> **Judges:** sign-in details are provided with the submission. The `judge` account can run the whole scenario, including approvals. `judge-viewer` is read-only, so you can see an unauthorized approval being refused.
 
 ## Why it runs on a Fly.io Sprite
 
